@@ -1,0 +1,4 @@
+OpenAI
+EmailMessage
+python-dotenv
+feedparser
